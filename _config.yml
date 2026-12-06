@@ -1,0 +1,5 @@
+# GitHub Pages builds this plain HTML site with Jekyll, which copies files as they are.
+# Folders starting with "_" (_mockups, _tools) are skipped automatically; these files are too.
+exclude:
+  - README.md
+  - .gitignore

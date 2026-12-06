@@ -1,0 +1,132 @@
+# cozyscreen.app
+
+The marketing website for CozyScreen, plus its privacy policy and support pages.
+Plain HTML and one CSS file. No frameworks, no build step, no JavaScript on the live pages, and no
+analytics, trackers, cookies or external fonts or scripts.
+
+```
+index.html            Home page
+privacy/index.html    Privacy policy   → https://cozyscreen.app/privacy/
+support/index.html    Support + FAQ    → https://cozyscreen.app/support/
+404.html              "Page not found" (GitHub Pages serves it automatically)
+css/style.css         All styles ("Panda Hug" theme)
+fonts/                Fredoka (WOFF2, Latin subset) + its SIL Open Font License
+images/               App icon sizes, Open Graph share image, screenshots
+images/screens/       iPad screenshots (placeholders for now, see below)
+CNAME                 Custom domain for GitHub Pages
+robots.txt, sitemap.xml, favicon.ico, apple-touch-icon.png
+_config.yml           Tells GitHub Pages what not to publish
+_mockups/             Source of the placeholder screenshots (not published)
+_tools/               Screenshot scripts (not published)
+```
+
+GitHub Pages skips folders whose names start with `_`, so `_mockups/` and `_tools/` never go live.
+
+## Preview locally
+
+From this folder:
+
+```sh
+python3 -m http.server 8000
+```
+
+Then open <http://localhost:8000>. The pages use paths that start with `/` (for example
+`/css/style.css`), so open them through the server, not by double-clicking the files. Python's
+server doesn't show `404.html` for missing pages; open <http://localhost:8000/404.html> to see it.
+
+## Publish to GitHub Pages
+
+1. Create a public repository under the `cozyscreen` account, for example `cozyscreen/cozyscreen-site`.
+2. Push this folder:
+   ```sh
+   git remote add origin https://github.com/cozyscreen/cozyscreen-site.git
+   git push -u origin main
+   ```
+3. On GitHub: **Settings → Pages → Build and deployment**, Source: **Deploy from a branch**,
+   Branch: **main**, folder **/ (root)**, then Save.
+4. Custom domain: the `CNAME` file already contains `cozyscreen.app`. At your domain registrar, add
+   these DNS records for the apex domain `cozyscreen.app`:
+   - `A` records: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+   - `AAAA` records (optional): `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`
+   - `CNAME` record for `www` → `cozyscreen.github.io`
+5. Back in Settings → Pages, wait for the DNS check to pass, then tick **Enforce HTTPS**.
+6. Recommended: verify the domain for the account (GitHub **Settings → Pages → Verified domains**)
+   so nobody else can claim it.
+
+Check GitHub's current docs ("Managing a custom domain for your GitHub Pages site") in case the IP
+addresses have changed.
+
+### Before launch
+
+- Add Apple's official **"Download on the App Store"** badge. There are two marked slots in
+  `index.html` (search for `APP STORE BADGE SLOT`): one in the hero, one in the final call to action.
+  Get the badge from Apple's marketing guidelines page and link it to the App Store listing.
+- Make sure `hello@cozyscreen.app` and `privacy@cozyscreen.app` receive mail.
+- If the app changes how it handles data, update `privacy/index.html` and its effective date, and
+  the `<lastmod>` dates in `sitemap.xml`.
+
+## Replace the placeholder screenshots
+
+Every screenshot is a placeholder illustration drawn in `_mockups/mock.js` (invented kid names,
+channels and pastel thumbnails). To swap in real screenshots, keep the same file names and sizes
+and the pages pick them up automatically. No HTML changes are needed.
+
+**Files** in `images/screens/`, each in two sizes:
+
+| Name | Shows | Used on the home page |
+|---|---|---|
+| `who-is-watching` | "Who's watching?" profile picker | step 2 (portrait), big buttons (landscape) |
+| `home` | Home feed | hero (landscape), no recommendations (portrait) |
+| `channels` | Channels tab tiles | approved channels (landscape) |
+| `channel-library` | One channel's videos | step 3 (portrait), every video (landscape) |
+| `favorites` | Favorites tab | favorites (portrait) |
+| `search` | Search results | search (landscape), big buttons (portrait) |
+| `voice-search` | Search tab with the mic and topics | voice search (portrait) |
+| `add-channels` | Adding channels | step 1 (portrait) |
+| `profiles` | Profiles screen | profiles (landscape) |
+| `filters` | Parent Settings filters | filters (landscape) |
+| `parent-settings` | Parent Settings overview | privacy promise (portrait) |
+| `pin` | "Enter your PIN" | PIN-locked settings (landscape) |
+| `og-image.png` (in `images/`) | Social share card, 1200 × 630 | link previews |
+
+Every name exists as `NAME-portrait` and `NAME-landscape`:
+
+| File | Size |
+|---|---|
+| `NAME-portrait.webp` | 1032 × 1376 |
+| `NAME-portrait-sm.webp` | 516 × 688 |
+| `NAME-landscape.webp` | 1376 × 1032 |
+| `NAME-landscape-sm.webp` | 688 × 516 |
+
+**Steps**
+
+1. Take the screenshots on an iPad, or in the Simulator. The app's `DesignTourTests` produce them
+   from sample data, which uses no real names. Any iPad with a 3:4 screen works. 13-inch iPad
+   screenshots (2064 × 2752) are ideal, because they also work for App Store Connect.
+   **Check every screenshot before using it**: use only sample or generic profile names (never a
+   real child's name) and no real people's faces in thumbnails.
+2. Name them like the table: `home-portrait.png`, `home-landscape.png` and so on, and put them in
+   one folder. You can replace only some of them.
+3. Convert them (needs Pillow, once: `python3 -m pip install --user pillow`):
+   ```sh
+   python3 _tools/screens.py ~/Desktop/real-screens
+   ```
+   This writes both sizes as WebP into `images/screens/`, scaling and center-cropping to the exact
+   sizes above.
+4. Preview locally, then commit.
+
+Real screenshots will contain YouTube thumbnails, which belong to their creators. Only use
+thumbnails from channels whose content you're comfortable showing in marketing, and keep YouTube's
+branding rules in mind (no YouTube logo as part of CozyScreen's branding).
+
+To update the share image, edit `_mockups/og.html` (it uses `home-landscape.webp`) and render it
+with Chrome as in `_tools/render-mockups.sh` at 1200 × 630, saving as `images/og-image.png`.
+
+**Re-rendering the placeholders** (only if you change `_mockups/`): `_tools/render-mockups.sh`
+(needs Google Chrome and Pillow) renders every screen in both orientations and converts them.
+Pass screen names to render just some: `_tools/render-mockups.sh home pin`.
+
+## Credits
+
+- Font: Fredoka, © 2016 The Fredoka Project Authors, SIL Open Font License 1.1 (`fonts/OFL.txt`).
+- CozyScreen uses YouTube API Services. Not affiliated with YouTube or Google.

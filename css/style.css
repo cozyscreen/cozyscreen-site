@@ -329,3 +329,23 @@ section { padding: clamp(4rem, 9vw, 7rem) 0; }
 .not-found img { width: 110px; height: 110px; border-radius: 26px; margin: 0 auto 1.6rem; box-shadow: var(--shadow-soft); }
 .not-found p { color: var(--gray); font-size: 1.2rem; }
 .checks + p { margin-top: 1rem; }
+
+/* Parent tools (Face ID, time limits, history, starter packs) */
+.tool-grid { list-style: none; padding: 0; margin: 0; display: grid; gap: 1.5rem; grid-template-columns: 1fr; }
+@media (min-width: 760px) { .tool-grid { grid-template-columns: 1fr 1fr; } }
+.tool { background: var(--surface); border-radius: var(--radius-lg); padding: clamp(1.5rem, 3vw, 2.2rem); box-shadow: var(--shadow-card); }
+.tool .icon-circle { width: 56px; height: 56px; margin-bottom: 1rem; }
+.tool .icon-circle svg { width: 28px; height: 28px; }
+.tool p { color: var(--gray); font-size: 1.08rem; }
+.tool p.small { font-size: .95rem; margin-bottom: 0; }
+
+/* CozyScreen Plus plans */
+.plan-list { list-style: none; padding: 0; margin: .6rem 0 1.2rem; display: grid; gap: .6rem; }
+.plan-list li { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; background: var(--surface); border-radius: var(--radius); padding: .8rem 1.1rem; box-shadow: var(--shadow-card); }
+.plan-name { font-weight: 600; }
+.plan-price { font-size: 1.5rem; font-weight: 600; }
+.plan-price small { font-size: .95rem; font-weight: 500; color: var(--gray); }
+.price-card .checks { margin-bottom: 1.2rem; }
+
+/* Placeholder copy the owner still has to write */
+.todo-note { background: var(--yellow); color: var(--yellow-ink); border-radius: var(--radius); padding: 1rem 1.2rem; border: 2px dashed currentColor; }

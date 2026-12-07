@@ -231,6 +231,7 @@
           <div class="feature-text">
             <span class="icon-circle ic-pink" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13.5" r="7.5"/><circle cx="6.2" cy="6" r="2.6"/><circle cx="17.8" cy="6" r="2.6"/><path d="M9.3 16c1.6 1.4 3.8 1.4 5.4 0"/><path d="M9.5 12h.01M14.5 12h.01"/></svg></span>
             <h3>A profile for each child, up to six</h3>
+            <p class="small muted">One profile on the free plan; up to six with CozyScreen Plus.</p>
             <p>Every child picks a fun animal: a bear, bunny, cat, frog, owl or panda. Each profile keeps its own channels, favorites, blocked videos and video length limit.</p>
             <ul class="checks">
               <li>Kids switch by tapping their own face</li>
@@ -277,6 +278,7 @@
               <li>Never searches the rest of YouTube</li>
               <li>Understands plurals: “trucks” finds “truck”</li>
               <li>Topic tiles like Trucks, Songs and Dinosaurs, which you can change</li>
+              <li>Free plan: each channel's newest 100 videos. CozyScreen Plus: every video</li>
             </ul>
             <p class="small muted">Searching works offline. Playing a video needs an internet connection.</p>
           </div>
@@ -318,7 +320,7 @@
             <p>Fine-tune what shows up, child by child. Filters apply everywhere: Home, channels, search and favorites.</p>
             <ul class="checks">
               <li><strong>Hide Shorts</strong>, on from the start</li>
-              <li><strong>Max video length</strong>: 10, 20, 30 or 60 minutes</li>
+              <li><strong>Max video length</strong>: 10, 20, 30 or 60 minutes (CozyScreen Plus)</li>
               <li><strong>Made for Kids only</strong>: show only videos YouTube marks as made for kids</li>
               <li><strong>Block any video</strong> with a long press. It disappears everywhere, and only you can bring it back</li>
             </ul>
@@ -394,6 +396,43 @@
     </div>
   </section>
 
+  <!-- 4b. Parent tools (Phase 1) -->
+  <section id="parent-tools" aria-labelledby="tools-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">For grown-ups</span>
+        <h2 id="tools-title">Calm limits, set by you.</h2>
+        <p>Quick to unlock for you, out of reach for little hands. Everything here stays on your iPad.</p>
+      </div>
+      <ul class="tool-grid">
+        <li class="tool">
+          <span class="icon-circle ic-lilac" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M9 9.5v1M15 9.5v1M12 9.5V13h-1M9.5 16c1.5 1 3.5 1 5 0"/></svg></span>
+          <h3>Face ID and Touch ID</h3>
+          <p>Open Parent Settings with a glance instead of typing your PIN. It's off until you turn it on, the iPad's passcode never unlocks it, and your PIN always works.</p>
+          <p class="small muted">Face and fingerprint checks happen inside iPadOS. CozyScreen never sees biometric data.</p>
+        </li>
+        <li class="tool">
+          <span class="icon-circle ic-blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></span>
+          <h3>Time limits and bedtime <span class="badge">Plus</span></h3>
+          <p>Set a daily watching limit and a bedtime for each child. Only time spent actually playing videos counts. When time is up, the video pauses and a sleepy panda says it's time for a break.</p>
+          <p class="small muted">Only your PIN or Face ID can add 15 or 30 more minutes.</p>
+        </li>
+        <li class="tool">
+          <span class="icon-circle ic-yellow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>
+          <h3>Watch history <span class="badge">Plus</span></h3>
+          <p>See what each child watched in the last 30 days, grouped by day. Only video IDs and times are kept on the iPad; titles and pictures are looked up when you open it, never saved.</p>
+          <p class="small muted">Entries delete themselves after 30 days. Clear a child's history anytime.</p>
+        </li>
+        <li class="tool">
+          <span class="icon-circle ic-green" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.8"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.8"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.8"/><path d="M17 14v6M14 17h6"/></svg></span>
+          <h3>Starter packs</h3>
+          <p>Not sure where to begin? Pick a pack, such as Learning, Music &amp; Songs, Animals &amp; Nature or Stories, and choose the channels you like from it. Nothing is added until you say so.</p>
+          <p class="small muted">Every suggested channel is checked against YouTube each time you open a pack.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
   <!-- 5. Privacy promise -->
   <section id="privacy" aria-labelledby="privacy-title">
     <div class="container promise">
@@ -427,11 +466,17 @@
     <div class="container">
       <div class="note-card">
         <span class="eyebrow">Built by a parent</span>
+        <!-- ==================== TODO (owner): YOUR WORDING HERE ====================
+             Replace the heading and the placeholder paragraph below with your own story.
+             Keep children's real names out of it. Earlier draft, for reference only:
         <h2 id="note-title">Made at home, for my own kid.</h2>
         <p>Hi! I'm a dad, and I built CozyScreen for my own little one.</p>
         <p>He loves a handful of YouTube channels: songs, trucks, gentle stories. But handing him the iPad always came with a little worry about where autoplay and recommendations would take him next.</p>
         <p>I wanted something simpler: a cozy screen with just the channels we'd chosen together, big buttons he could use on his own, and nothing going on behind the scenes. I couldn't find it, so I made it.</p>
         <p>CozyScreen is the app we use at home every day. I hope it brings a little calm to your family too.</p>
+             ======================================================================= -->
+        <h2 id="note-title">Built by a parent</h2>
+        <p class="todo-note"><strong>TODO:</strong> The owner's own words go here: why CozyScreen was made, and what it's like at home.</p>
         <div class="signature">
           <span class="icon-circle ic-pink" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.3-8.8-8.5C1.9 8.4 4 5 7.3 5c2 0 3.4 1 4.7 2.7C13.3 6 14.7 5 16.7 5 20 5 22.1 8.4 20.8 11.5 19 15.7 12 20 12 20z"/></svg></span>
           <span>A parent, and the person who builds CozyScreen</span>
@@ -440,24 +485,42 @@
     </div>
   </section>
 
-  <!-- 7. Pricing teaser -->
+  <!-- 7. Pricing -->
   <section class="band" id="pricing" aria-labelledby="pricing-title">
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Pricing</span>
-        <h2 id="pricing-title">Free to start. CozyScreen Plus unlocks more for growing families.</h2>
-        <p>Watching videos is always free. Prices will be announced at launch.</p>
+        <h2 id="pricing-title">Free to start. CozyScreen Plus for growing families.</h2>
+        <p><strong>Watching approved channels is always free.</strong> CozyScreen Plus adds parental controls only, and is bought by a grown-up in Parent Settings, behind the PIN.</p>
       </div>
       <div class="pricing">
         <div class="price-card">
           <h3>CozyScreen</h3>
           <p class="price">Free</p>
-          <p>Everything you need to get started: approved channels, big kid-friendly screens, your PIN, and the full privacy promise. No account needed.</p>
+          <ul class="checks">
+            <li>Unlimited watching of your approved channels</li>
+            <li>1 kid profile and up to 5 channels</li>
+            <li>Search each channel's newest videos</li>
+            <li>Hide Shorts and Made for Kids filters</li>
+            <li>Face ID, starter packs and the full privacy promise</li>
+          </ul>
         </div>
         <div class="price-card plus">
-          <h3>CozyScreen Plus <span class="badge">Coming soon</span></h3>
-          <p class="price">More for growing families</p>
-          <p>Extra parental controls for families who want more, as an optional purchase handled by Apple. Details coming soon.</p>
+          <h3>CozyScreen Plus</h3>
+          <ul class="plan-list" aria-label="CozyScreen Plus plans">
+            <li><span class="plan-name">Monthly</span><span class="plan-price">$2.99<small> / month</small></span></li>
+            <li><span class="plan-name">Yearly <span class="badge">7-day free trial</span></span><span class="plan-price">$19.99<small> / year</small></span></li>
+            <li><span class="plan-name">Lifetime</span><span class="plan-price">$39.99<small> once</small></span></li>
+          </ul>
+          <ul class="checks">
+            <li>Up to 6 kid profiles and unlimited channels</li>
+            <li>Search every video from your channels</li>
+            <li>Max video length filter</li>
+            <li>Daily time limits and bedtime</li>
+            <li>Watch history for each kid</li>
+          </ul>
+          <p class="small"><strong>Watching approved channels is always free</strong>, with or without Plus.</p>
+          <p class="small muted">Prices in US dollars; the App Store shows your local price. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the period. The free trial is for new subscribers and becomes a paid yearly subscription unless cancelled. Manage or cancel anytime in your Apple Account settings. Purchases are handled by Apple.</p>
         </div>
       </div>
     </div>
@@ -472,10 +535,8 @@
         <p>Plans, not promises: no dates yet, but here's where CozyScreen is headed.</p>
       </div>
       <ul class="roadmap">
-        <li><span class="icon-circle ic-lilac" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M9 9.5v1M15 9.5v1M12 9.5V13h-1M9.5 16c1.5 1 3.5 1 5 0"/></svg></span>Face ID for Parent Settings</li>
-        <li><span class="icon-circle ic-blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></span>Time limits and bedtime</li>
-        <li><span class="icon-circle ic-yellow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>Watch history for parents</li>
         <li><span class="icon-circle ic-green" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span>CozyScreen for iPhone</li>
+        <li><span class="icon-circle ic-blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19a4.5 4.5 0 0 0 .5-9 6 6 0 0 0-11.6 1.5A3.75 3.75 0 0 0 7 19z"/></svg></span>iCloud sync with your family's iCloud</li>
         <li><span class="icon-circle ic-pink" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="8" height="13" rx="2"/><rect x="13.5" y="3.5" width="8" height="16.5" rx="2"/><path d="M10.5 12h3"/></svg></span>Manage from a parent's iPhone</li>
       </ul>
     </div>
@@ -495,7 +556,7 @@
         </details>
         <details>
           <summary>Is CozyScreen free?</summary>
-          <div class="answer"><p>Yes, it's free to start. CozyScreen Plus will add extra parental controls as an optional purchase, handled by Apple. Watching videos is always free.</p></div>
+          <div class="answer"><p>Yes. CozyScreen is free to download, and watching your approved channels is always free. CozyScreen Plus adds extra parental controls (more profiles and channels, full-library search, max video length, time limits and bedtime, and watch history) for $2.99 a month, $19.99 a year with a 7-day free trial, or $39.99 once. Purchases are handled by Apple and sit behind your PIN.</p></div>
         </details>
         <details>
           <summary>Which devices does it work on?</summary>

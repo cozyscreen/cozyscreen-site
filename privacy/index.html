@@ -46,7 +46,7 @@
     <header class="doc-head">
       <h1>Privacy Policy</h1>
       <p class="lead">CozyScreen is an iPad app that lets kids watch only the YouTube channels a parent approves. This policy explains, in plain language, what the app does and doesn't do with information.</p>
-      <p class="muted"><strong>Effective date:</strong> December 6, 2026</p>
+      <p class="muted"><strong>Effective date:</strong> December 7, 2026 (last updated December 7, 2026)</p>
     </header>
 
     <div class="card summary-card">
@@ -55,7 +55,9 @@
         <li>There are no accounts. You never sign up or sign in.</li>
         <li>CozyScreen contains no advertising, analytics, tracking or crash-reporting code.</li>
         <li>We don't collect personal information about you or your children.</li>
-        <li>Everything CozyScreen saves stays on your iPad. We don't run any servers.</li>
+        <li>Everything CozyScreen saves stays on your iPad, including watch history and time limits. We don't run any servers.</li>
+        <li>Purchases are handled by Apple. We never see your payment details.</li>
+        <li>Face ID and Touch ID are handled entirely by iPadOS. We never receive biometric data.</li>
         <li>Videos play in YouTube's official player, which is run by Google under Google's own policies.</li>
         <li>You can erase everything at any time with “Delete all CozyScreen data.”</li>
       </ul>
@@ -73,17 +75,20 @@
       <li><strong>Kid profiles:</strong> the nickname you type for each child and the animal avatar and color you choose. No photos, birthdays or other details are asked for.</li>
       <li><strong>Approved channels</strong> for each child.</li>
       <li><strong>Favorites and blocked videos</strong> for each child.</li>
-      <li><strong>Settings</strong>, such as Hide Shorts, maximum video length, “Only show videos marked Made for Kids,” search topics and whether switching profiles needs the PIN.</li>
+      <li><strong>Settings</strong>, such as Hide Shorts, maximum video length, “Only show videos marked Made for Kids,” search topics, whether switching profiles needs the PIN, and whether “Unlock with Face ID” is on.</li>
+      <li><strong>Watch history</strong> (CozyScreen Plus) for each child: only the video's ID, its channel's ID, which child watched it and when. No titles or pictures are saved. When you open History, titles and thumbnails are fetched live from YouTube, shown, and never stored. Each entry is deleted automatically after 30 days, and you can clear a child's history at any time.</li>
+      <li><strong>Time limits and bedtime</strong> (CozyScreen Plus) for each child: the daily limit and bedtime you choose, and how many minutes of video were played today. This is kept only to show the break screen at the right time.</li>
       <li><strong>Your parent PIN</strong>, stored only as a salted hash (a scrambled fingerprint that can't be turned back into the PIN). The PIN itself is never stored in plain text and never leaves the iPad.</li>
       <li><strong>Cached video information</strong> from YouTube, such as video titles, thumbnails, durations and whether a video is marked Made for Kids. This is refreshed or deleted within 30 days, as YouTube's rules require.</li>
       <li>The date you agreed to the terms during setup.</li>
     </ul>
     <p>This information isn't currently synced or backed up to any server of ours.</p>
+    <p><strong>App Store privacy label: “Data Not Collected.”</strong> Apple counts data as “collected” only when it's sent off the device to the developer or to partners. Everything above stays on your iPad, so CozyScreen's App Store label is “Data Not Collected.” Requests to YouTube and the video player are described in section 3, and purchases in section 9.</p>
 
     <h2 id="youtube">3. YouTube and Google</h2>
     <p>CozyScreen uses <strong>YouTube API Services</strong>. By using CozyScreen, you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
     <ul>
-      <li><strong>Looking up channels and videos.</strong> When you search for a channel or when CozyScreen checks for new videos, your iPad sends requests directly to the YouTube Data API, run by Google. These requests include what's needed to answer them, such as the channel name you typed or the IDs of the videos and channels you approved. As with any internet request, Google receives your device's IP address.</li>
+      <li><strong>Looking up channels and videos.</strong> When you search for a channel, when CozyScreen checks for new videos, or when you open a child's watch history, your iPad sends requests directly to the YouTube Data API, run by Google. These requests include what's needed to answer them, such as the channel name you typed or the IDs of the videos and channels you approved. As with any internet request, Google receives your device's IP address.</li>
       <li><strong>Playing videos.</strong> Videos play in YouTube's official embedded player, which is run by Google. CozyScreen doesn't change the player. The player serves video content and ads as a third party, under Google's own policies. While a video plays, it may store and read cookies or similar technologies (such as local storage) on the iPad, and Google may collect information through it. For videos marked Made for Kids, YouTube says it turns off personalized ads. CozyScreen sets the player up so that it doesn't keep cookies or website data between videos.</li>
       <li><strong>Pictures.</strong> Video thumbnails and channel pictures load directly from Google's servers, which receive your device's IP address, like any web request.</li>
     </ul>
@@ -94,31 +99,34 @@
     <p>If you turn on “Tap and talk,” your child can search their approved videos by speaking. Speech is turned into words <strong>on the iPad</strong>, using Apple's on-device speech recognition, and is never sent anywhere: not to us, not to Apple's servers and not to Google. Audio isn't recorded or saved. The words are only used to search videos already saved from your approved channels.</p>
     <p>CozyScreen asks for microphone and speech recognition permission only when a parent turns the feature on. You can turn either permission off at any time in the iPad's Settings app.</p>
 
-    <h2 id="delete">5. How to delete everything</h2>
+    <h2 id="face-id">5. Face ID and Touch ID</h2>
+    <p>You can choose to unlock Parent Settings with Face ID or Touch ID instead of typing the PIN. It's off until you turn it on in Parent Settings → Security. The check is done entirely by iPadOS: CozyScreen only receives a yes-or-no answer. We never receive, store or have access to your face data, fingerprints or any other biometric information. The iPad's own passcode is never accepted, and the PIN always works as a fallback.</p>
+
+    <h2 id="delete">6. How to delete everything</h2>
     <p>You can erase all of CozyScreen's data at any time:</p>
     <ul>
-      <li><strong>In the app:</strong> open the Settings tab, enter your PIN, then go to Parent Settings → About → <strong>Delete all CozyScreen data</strong> and confirm. This removes every kid profile, channel, favorite, blocked video, setting, cached video and thumbnail, and your PIN.</li>
+      <li><strong>In the app:</strong> open the Settings tab, enter your PIN, then go to Parent Settings → About → <strong>Delete all CozyScreen data</strong> and confirm. This removes every kid profile, channel, favorite, blocked video, watch history entry, time limit, setting, cached video and thumbnail, and your PIN.</li>
       <li><strong>Or delete the app</strong> from your iPad. Its data is removed along with it.</li>
     </ul>
     <p>Because we never receive your data, there's nothing for us to delete on our side.</p>
 
-    <h2 id="children">6. Children's privacy</h2>
-    <p>CozyScreen is designed for families with young children. It collects no personal information from children, has no chat, no social features and no sign-in, and shows children no external links, prices or ads of its own. Kid nicknames and avatars stay on the iPad. Settings and links that leave the app are behind the parent PIN, and future purchases will be too.</p>
+    <h2 id="children">7. Children's privacy</h2>
+    <p>CozyScreen is designed for families with young children. It collects no personal information from children, has no chat, no social features and no sign-in, and shows children no external links, prices or ads of its own. Kid nicknames and avatars stay on the iPad. Settings, purchases and links that leave the app are all behind the parent PIN (or Face ID / Touch ID, if you turn it on). Children never see prices or the purchase screen.</p>
     <p>We designed CozyScreen with children's privacy laws such as the U.S. Children's Online Privacy Protection Act (COPPA) in mind. Because videos are played by YouTube's embedded player, Google's handling of information in the player is covered by Google's policies, not ours.</p>
 
-    <h2 id="icloud">7. iCloud sync (not active)</h2>
+    <h2 id="icloud">8. iCloud sync (not active)</h2>
     <p>CozyScreen doesn't use iCloud today. If we add iCloud sync in the future, your CozyScreen data would be stored in your family's own iCloud account, run by Apple, and not on any server of ours. We would update this policy before it's turned on.</p>
 
-    <h2 id="purchases">8. Purchases (not available yet)</h2>
-    <p>CozyScreen is free to download. In the future we plan to offer optional purchases (CozyScreen Plus). These would be handled entirely by Apple through the App Store. We never see your name, Apple ID or payment details; the app only checks with Apple whether a purchase is active on the device.</p>
+    <h2 id="purchases">9. Purchases (CozyScreen Plus)</h2>
+    <p>CozyScreen is free to download, and watching approved channels is always free. CozyScreen Plus is an optional subscription or one-time purchase that adds parental controls. Purchases are processed entirely by Apple through the App Store, under Apple's own privacy policy. We never see your name, Apple Account, email address or payment details. The app only asks Apple, on the iPad, whether a CozyScreen Plus purchase is active. CozyScreen doesn't store purchase records itself and doesn't send them to us or anyone else. You can manage or cancel a subscription in your Apple Account settings.</p>
 
-    <h2 id="website">9. This website</h2>
+    <h2 id="website">10. This website</h2>
     <p>cozyscreen.app uses no cookies, analytics or trackers and loads no outside fonts or scripts. It's hosted on GitHub Pages, which, like any web host, may keep basic server logs (such as IP addresses) for security. See <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a> for details.</p>
 
-    <h2 id="changes">10. Changes to this policy</h2>
+    <h2 id="changes">11. Changes to this policy</h2>
     <p>If CozyScreen changes how it handles information, we'll update this page and the effective date above before the change takes effect. Important changes will also be mentioned in the app's update notes.</p>
 
-    <h2 id="contact">11. Contact</h2>
+    <h2 id="contact">12. Contact</h2>
     <div class="card contact-card">
       <p>Questions about privacy? Write to <a href="mailto:privacy@cozyscreen.app">privacy@cozyscreen.app</a>. For everything else, <a href="mailto:hello@cozyscreen.app">hello@cozyscreen.app</a>.</p>
     </div>

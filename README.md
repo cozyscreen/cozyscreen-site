@@ -67,9 +67,11 @@ addresses have changed.
 
 ## Replace the placeholder screenshots
 
-Every screenshot is a placeholder illustration drawn in `_mockups/mock.js` (invented kid names,
-channels and pastel thumbnails). To swap in real screenshots, keep the same file names and sizes
-and the pages pick them up automatically. No HTML changes are needed.
+The screenshots are real CozyScreen screens on an iPad simulator with the app's sample data
+(generic kids "Kid A" and "Kid B", invented channels, pastel placeholder thumbnails; no real
+channels, logos or video frames). They come from the app repo's `WebsiteScreenshotTests`
+(`TEST_RUNNER_COZYSCREEN_WEBSITE=1`), turned into WebP with `_tools/screens.py`. When you replace
+one, keep the file name and size and update its `alt` text in `index.html` to match.
 
 **Files** in `images/screens/`, each in two sizes:
 
@@ -84,12 +86,12 @@ and the pages pick them up automatically. No HTML changes are needed.
 | `voice-search` | Search tab with the mic and topics | voice search (portrait) |
 | `add-channels` | Adding channels | step 1 (portrait) |
 | `profiles` | Profiles screen | profiles (landscape) |
-| `filters` | Parent Settings filters | filters (landscape) |
+| `filters` | Parent Settings filters | filters (portrait) |
 | `parent-settings` | Parent Settings overview | privacy promise (portrait) |
 | `pin` | "Enter your PIN" | PIN-locked settings (landscape) |
 | `og-image.png` (in `images/`) | Social share card, 1200 × 630 | link previews |
 
-Every name exists as `NAME-portrait` and `NAME-landscape`:
+Every name exists as `NAME-portrait` and `NAME-landscape`, except `parent-settings`, `add-channels` and `filters`, which are portrait only (their landscape layout shows the About section's "Developed with YouTube" logo, kept off the website):
 
 | File | Size |
 |---|---|

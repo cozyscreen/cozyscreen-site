@@ -8,6 +8,8 @@ analytics, trackers, cookies or external fonts or scripts.
 index.html            Home page
 privacy/index.html    Privacy policy   → https://cozyscreen.app/privacy/
 support/index.html    Support + FAQ    → https://cozyscreen.app/support/
+press/index.html      Press kit        → https://cozyscreen.app/press/
+press/*.png, *.zip    Press downloads: 1024 app icon, sample-data screenshots (iPad 13", iPhone 6.9")
 404.html              "Page not found" (GitHub Pages serves it automatically)
 css/style.css         All styles ("Panda Hug" theme)
 fonts/                Fredoka (WOFF2, Latin subset) + its SIL Open Font License
@@ -127,6 +129,13 @@ with Chrome as in `_tools/render-mockups.sh` at 1200 × 630, saving as `images/o
 **Re-rendering the placeholders** (only if you change `_mockups/`): `_tools/render-mockups.sh`
 (needs Google Chrome and Pillow) renders every screen in both orientations and converts them.
 Pass screen names to render just some: `_tools/render-mockups.sh home pin`.
+
+## SEO
+
+Every page has its own `<title>`, meta description, canonical URL, Open Graph and Twitter card tags.
+The home page carries JSON-LD (`WebSite` + `SoftwareApplication`) with no price and no ratings:
+add `offers` only after launch, and never add ratings that don't come from the App Store.
+When a page changes, update its `<lastmod>` in `sitemap.xml`.
 
 ## Credits
 

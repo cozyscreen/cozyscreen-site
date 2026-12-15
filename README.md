@@ -137,6 +137,20 @@ The home page carries JSON-LD (`WebSite` + `SoftwareApplication`) with no price 
 add `offers` only after launch, and never add ratings that don't come from the App Store.
 When a page changes, update its `<lastmod>` in `sitemap.xml`.
 
+## Lighthouse (2026-12-15)
+
+Lighthouse 12 (headless Chrome, local server, `npx lighthouse`), mobile and desktop presets:
+
+| Page | Performance | Accessibility | Best practices | SEO |
+|---|---|---|---|---|
+| `/` | 100 / 100 | 100 / 100 | 100 / 100 | 100 / 100 |
+| `/support/` | 100 / 100 | 100 / 100 | 100 / 100 | 100 / 100 |
+| `/press/` | 100 / 100 | 100 / 100 | 100 / 100 | 100 / 100 |
+| `/privacy/` | 100 / 100 | 100 / 100 | 100 / 100 | 100 / 100 |
+
+Re-run after changes (needs Node): `python3 -m http.server 8765` here, then
+`npx lighthouse http://127.0.0.1:8765/support/ --view` (add `--preset=desktop` for desktop).
+
 ## Credits
 
 - Font: Fredoka, © 2016 The Fredoka Project Authors, SIL Open Font License 1.1 (`fonts/OFL.txt`).

@@ -7,6 +7,14 @@
   font-style: normal;
   font-display: swap;
 }
+/* Caveat (SIL OFL 1.1), subset to the letters of the "Samir" signature only. */
+@font-face {
+  font-family: "Caveat Signature";
+  src: url("/fonts/caveat-signature.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
 
 :root {
   --bg: #FAF7F2;
@@ -180,14 +188,53 @@ section { padding: clamp(4rem, 9vw, 7rem) 0; }
 .store-note { color: var(--gray); font-size: .98rem; }
 
 /* ---------- Why CozyScreen? ---------- */
-.why-grid { list-style: none; padding: 0; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: center; gap: 1.25rem; max-width: 1040px; }
-.why-item {
-  flex: 1 1 290px; max-width: 336px; display: grid; grid-template-columns: 48px 1fr; gap: 1rem; align-items: start;
-  background: var(--bg); border-radius: var(--radius); padding: 1.4rem;
+.why-section {
+  position: relative; overflow: hidden; isolation: isolate;
+  background: linear-gradient(180deg, #EAF8F3 0%, #F4FBF8 100%);
+  padding: clamp(3.5rem, 7vw, 5rem) 0;
 }
+.why-section::before, .why-section::after {
+  content: ""; position: absolute; z-index: -1; border-radius: 50%; pointer-events: none;
+}
+.why-section::before { width: 420px; height: 420px; right: -150px; top: -170px; background: radial-gradient(circle, rgba(60, 198, 168, .22) 0%, rgba(60, 198, 168, 0) 68%); }
+.why-section::after { width: 360px; height: 360px; left: -150px; bottom: -160px; background: radial-gradient(circle, rgba(255, 240, 184, .9) 0%, rgba(255, 240, 184, 0) 68%); }
+.why-section .container { position: relative; }
+.why-section .container::before, .why-section .container::after {
+  content: ""; position: absolute; z-index: -1; border-radius: 50%; pointer-events: none;
+}
+.why-section .container::before { width: 64px; height: 64px; left: 2%; top: 1.5rem; background: var(--pink); opacity: .8; }
+.why-section .container::after { width: 40px; height: 40px; right: 4%; bottom: -1.5rem; background: var(--lilac); opacity: .9; }
+.why-section .section-head { margin-bottom: clamp(1.8rem, 3.5vw, 2.4rem); }
+.why-section .section-head h2 { margin-bottom: .35em; }
+.why-section .section-head p { margin: 0; }
+.why-grid { list-style: none; padding: 0; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: center; gap: 1.25rem; max-width: 1080px; }
+.why-item {
+  --tint: var(--mint-soft); --tint-ink: var(--blue-ink);
+  flex: 0 1 340px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .9rem; text-align: center;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--tint) 45%, #fff) 0%, #fff 70%);
+  border-radius: var(--radius); padding: 1.7rem 1.5rem 1.6rem;
+  border: 1px solid color-mix(in srgb, var(--tint) 70%, var(--divider));
+  border-top: 5px solid color-mix(in srgb, var(--tint-ink) 40%, var(--tint));
+  box-shadow: 0 6px 18px rgba(91, 60, 30, .08);
+}
+.why-item:nth-child(1) { --tint: var(--blue); --tint-ink: var(--blue-ink); }
+.why-item:nth-child(2) { --tint: var(--lilac); --tint-ink: var(--lilac-ink); }
+.why-item:nth-child(3) { --tint: var(--green); --tint-ink: var(--green-ink); }
+.why-item:nth-child(4) { --tint: var(--peach); --tint-ink: var(--peach-ink); }
+.why-item:nth-child(5) { --tint: var(--yellow); --tint-ink: var(--yellow-ink); }
+.why-item .icon-circle { width: 68px; height: 68px; box-shadow: 0 0 0 6px color-mix(in srgb, var(--tint) 45%, #fff); }
+.why-item .icon-circle svg { width: 34px; height: 34px; }
 .why-item p { margin: 0; color: var(--gray); font-size: 1.05rem; line-height: 1.5; }
-.why-item strong { display: block; color: var(--ink); font-size: 1.15rem; margin-bottom: .2rem; }
-@media (max-width: 700px) { .why-item { max-width: none; } }
+.why-item strong { display: block; color: var(--ink); font-size: 1.2rem; line-height: 1.3; margin-bottom: .3rem; }
+.why-item:hover { box-shadow: 0 14px 30px rgba(91, 60, 30, .14); }
+@media (prefers-reduced-motion: no-preference) {
+  .why-item { transition: transform .2s ease, box-shadow .2s ease; }
+  .why-item:hover { transform: translateY(-4px); }
+}
+@media (max-width: 720px) {
+  .why-item { flex-basis: 100%; }
+  .why-section .container::before, .why-section .container::after { display: none; }
+}
 
 .icon-circle { width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; flex: none; }
 .icon-circle svg { width: 24px; height: 24px; }
@@ -284,7 +331,7 @@ section { padding: clamp(4rem, 9vw, 7rem) 0; }
 }
 .fpanel-title { text-align: center; margin: 0; }
 .fpanel:focus-visible { outline-offset: 6px; }
-.fpanel-art { display: none; }
+.fpanel-art.ipad { display: block; width: 100%; max-width: 600px; margin-inline: auto; }
 .fgrid { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; grid-template-columns: 1fr; }
 .fcard { background: var(--bg); border-radius: var(--radius); padding: 1.1rem 1.25rem; }
 .fcard h4 { display: flex; align-items: center; gap: .7rem; margin: 0 0 .45rem; font-size: 1.15rem; line-height: 1.25; font-weight: 600; }
@@ -293,12 +340,12 @@ section { padding: clamp(4rem, 9vw, 7rem) 0; }
 .fcard .icon-circle svg { width: 21px; height: 21px; }
 .fcard p { margin: 0; color: var(--gray); font-size: 1rem; line-height: 1.5; }
 @media (min-width: 700px) { .fgrid { grid-template-columns: 1fr 1fr; } }
-@media (min-width: 1000px) {
-  .fpanel { grid-template-columns: 250px 1fr; gap: 2.5rem; }
+@media (min-width: 1100px) {
+  .fpanel { grid-template-columns: minmax(0, 580px) minmax(0, 1fr); gap: 2.5rem; align-items: center; }
   .fpanel-title { grid-column: 1 / -1; }
-  .fpanel-art { display: block; width: 100%; }
-  .fcard { padding: 1rem 1.15rem; }
-  .fcard p { font-size: .98rem; }
+  .fpanel-art.ipad { max-width: 580px; }
+  .fgrid { grid-template-columns: 1fr; gap: .85rem; }
+  .fcard { padding: .95rem 1.2rem; }
 }
 
 .feature-art { display: flex; justify-content: center; position: relative; }
@@ -330,6 +377,13 @@ section { padding: clamp(4rem, 9vw, 7rem) 0; }
 .note-card::before { left: 40px; }
 .note-card::after { right: 40px; }
 .note-card p { font-size: 1.2rem; }
+.note-card .signature-script {
+  width: fit-content; margin: 1.8rem 0 .2rem; padding-right: .3em;
+  font-family: "Caveat Signature", "Bradley Hand", "Segoe Script", cursive; font-weight: 600;
+  font-size: clamp(3.2rem, 8vw, 4.2rem); line-height: 1; color: var(--ink);
+  transform: rotate(-3deg); transform-origin: left center;
+}
+.signature-script + .signature { margin-top: .6rem; }
 .signature { margin-top: 1.6rem; display: flex; align-items: center; gap: .9rem; color: var(--gray); }
 .signature .icon-circle { width: 52px; height: 52px; }
 

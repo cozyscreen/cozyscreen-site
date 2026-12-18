@@ -13,7 +13,8 @@ press/*.png, *.zip    Press downloads: 1024 app icon, sample-data screenshots (i
 404.html              "Page not found" (GitHub Pages serves it automatically)
 css/style.css         All styles ("Panda Hug" theme)
 js/site.js            Home page "How it works" carousel and Features tabs (vanilla JS; both work without it)
-fonts/                Fredoka (WOFF2, Latin subset) + its SIL Open Font License
+fonts/                Fredoka (WOFF2, Latin subset) + its SIL Open Font License (OFL.txt);
+                      Caveat, subset to "Samir" for the home page signature + OFL-Caveat.txt
 images/               App icon sizes, Open Graph share image, screenshots
 images/screens/       iPad screenshots (placeholders for now, see below)
 CNAME                 Custom domain for GitHub Pages
@@ -89,8 +90,8 @@ one, keep the file name and size and update its `alt` text in `index.html` to ma
 | `voice-search` | Search tab with the mic and topics | not used right now |
 | `add-channels` | Adding channels | How it works carousel, slide 1 (portrait) |
 | `profiles` | Profiles screen | not used right now |
-| `filters` | Parent Settings filters | Features "For parents" tab (portrait) |
-| `parent-settings` | Parent Settings overview | privacy promise (portrait) |
+| `filters` | Parent Settings filters | privacy promise (portrait) |
+| `parent-settings` | Parent Settings overview | Features "For parents" tab (portrait) |
 | `pin` | "Enter your PIN" | Features "Privacy" tab (portrait) |
 | `og-image.png` (in `images/`) | Social share card, 1200 × 630 | link previews |
 
@@ -161,4 +162,8 @@ Re-run after changes (needs Node): `python3 -m http.server 8765` here, then
 ## Credits
 
 - Font: Fredoka, © 2016 The Fredoka Project Authors, SIL Open Font License 1.1 (`fonts/OFL.txt`).
+- Signature font: Caveat, © 2014 The Caveat Project Authors, SIL Open Font License 1.1
+  (`fonts/OFL-Caveat.txt`). `fonts/caveat-signature.woff2` is the weight-600 instance subset to the
+  letters S, a, m, i, r. If the signature text changes, re-subset with fontTools:
+  `pyftsubset Caveat-600.ttf --text="NewText" --flavor=woff2 --output-file=fonts/caveat-signature.woff2`.
 - CozyScreen uses YouTube API Services. Not affiliated with YouTube or Google.

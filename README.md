@@ -1,7 +1,7 @@
 # cozyscreen.app
 
 The marketing website for CozyScreen, plus its privacy policy and support pages.
-Plain HTML and one CSS file. No frameworks, no build step, no JavaScript on the live pages, and no
+Plain HTML, one CSS file and one small script (`js/site.js`, home page only). No frameworks, no build step, no libraries, and no
 analytics, trackers, cookies or external fonts or scripts.
 
 ```
@@ -12,6 +12,7 @@ press/index.html      Press kit        → https://cozyscreen.app/press/
 press/*.png, *.zip    Press downloads: 1024 app icon, sample-data screenshots (iPad 13", iPhone 6.9")
 404.html              "Page not found" (GitHub Pages serves it automatically)
 css/style.css         All styles ("Panda Hug" theme)
+js/site.js            Home page "How it works" carousel and Features tabs (vanilla JS; both work without it)
 fonts/                Fredoka (WOFF2, Latin subset) + its SIL Open Font License
 images/               App icon sizes, Open Graph share image, screenshots
 images/screens/       iPad screenshots (placeholders for now, see below)
@@ -79,18 +80,18 @@ one, keep the file name and size and update its `alt` text in `index.html` to ma
 
 | Name | Shows | Used on the home page |
 |---|---|---|
-| `who-is-watching` | "Who's watching?" profile picker | step 2 (portrait), big buttons (landscape) |
-| `home` | Home feed | hero (landscape), no recommendations (portrait) |
-| `channels` | Channels tab tiles | approved channels (landscape) |
-| `channel-library` | One channel's videos | step 3 (portrait), every video (landscape) |
-| `favorites` | Favorites tab | favorites (portrait) |
-| `search` | Search results | search (landscape), big buttons (portrait) |
-| `voice-search` | Search tab with the mic and topics | voice search (portrait) |
-| `add-channels` | Adding channels | step 1 (portrait) |
-| `profiles` | Profiles screen | profiles (landscape) |
-| `filters` | Parent Settings filters | filters (portrait) |
+| `who-is-watching` | "Who's watching?" profile picker | How it works carousel, slide 2 (portrait) |
+| `home` | Home feed | hero (landscape), Features "For kids" tab (portrait) |
+| `channels` | Channels tab tiles | not used right now |
+| `channel-library` | One channel's videos | How it works carousel, slide 3 (portrait) |
+| `favorites` | Favorites tab | not used right now |
+| `search` | Search results | not used right now |
+| `voice-search` | Search tab with the mic and topics | not used right now |
+| `add-channels` | Adding channels | How it works carousel, slide 1 (portrait) |
+| `profiles` | Profiles screen | not used right now |
+| `filters` | Parent Settings filters | Features "For parents" tab (portrait) |
 | `parent-settings` | Parent Settings overview | privacy promise (portrait) |
-| `pin` | "Enter your PIN" | PIN-locked settings (landscape) |
+| `pin` | "Enter your PIN" | Features "Privacy" tab (portrait) |
 | `og-image.png` (in `images/`) | Social share card, 1200 × 630 | link previews |
 
 Every name exists as `NAME-portrait` and `NAME-landscape`, except `parent-settings`, `add-channels` and `filters`, which are portrait only (their landscape layout shows the About section's "Developed with YouTube" logo, kept off the website):
@@ -119,6 +120,11 @@ Every name exists as `NAME-portrait` and `NAME-landscape`, except `parent-settin
    sizes above.
 4. Preview locally, then commit.
 
+**How it works carousel:** each slide in `index.html` is a `<div class="carousel-slide">` with one
+`<figure class="ipad portrait">` and a caption. To swap a picture, change its `src`, `srcset` and
+`alt`. For a landscape shot use `class="ipad landscape"` with `width="1376" height="1032"`. Add or
+remove whole slides freely: the dots and "N of M" labels are built by `js/site.js`.
+
 Real screenshots will contain YouTube thumbnails, which belong to their creators. Only use
 thumbnails from channels whose content you're comfortable showing in marketing, and keep YouTube's
 branding rules in mind (no YouTube logo as part of CozyScreen's branding).
@@ -137,9 +143,9 @@ The home page carries JSON-LD (`WebSite` + `SoftwareApplication`) with no price 
 add `offers` only after launch, and never add ratings that don't come from the App Store.
 When a page changes, update its `<lastmod>` in `sitemap.xml`.
 
-## Lighthouse (2026-12-15)
+## Lighthouse (2026-12-18)
 
-Lighthouse 12 (headless Chrome, local server, `npx lighthouse`), mobile and desktop presets:
+Lighthouse 13.9.0 (headless Chrome, local server, portable Node), mobile and desktop presets:
 
 | Page | Performance | Accessibility | Best practices | SEO |
 |---|---|---|---|---|
@@ -147,6 +153,7 @@ Lighthouse 12 (headless Chrome, local server, `npx lighthouse`), mobile and desk
 | `/support/` | 100 / 100 | 100 / 100 | 100 / 100 | 100 / 100 |
 | `/press/` | 100 / 100 | 100 / 100 | 100 / 100 | 100 / 100 |
 | `/privacy/` | 100 / 100 | 100 / 100 | 100 / 100 | 100 / 100 |
+| `/terms/` | 100 / 100 | 100 / 100 | 100 / 100 | 100 / 100 |
 
 Re-run after changes (needs Node): `python3 -m http.server 8765` here, then
 `npx lighthouse http://127.0.0.1:8765/support/ --view` (add `--preset=desktop` for desktop).

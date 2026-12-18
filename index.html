@@ -28,6 +28,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/site.js" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -118,82 +119,105 @@
     </div>
   </section>
 
-  <!-- 2. Problem → solution -->
+  <!-- 2. Why CozyScreen? -->
   <section class="band" aria-labelledby="why-title">
     <div class="container">
       <div class="section-head">
-        <span class="eyebrow">Why CozyScreen</span>
-        <h2 id="why-title">YouTube has wonderful shows for kids. Getting to them can be stressful.</h2>
-        <p>You hand over the iPad for one gentle song, and ten minutes later your child is somewhere you'd never have picked. CozyScreen keeps the good parts and leaves out the rest.</p>
+        <h2 id="why-title">Why CozyScreen?</h2>
+        <p>Most kids' video apps are built around feeds that keep kids watching. CozyScreen is built around your choices.</p>
       </div>
-      <div class="compare">
-        <div class="panel before">
-          <h3><span class="icon-circle ic-gray" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></span>The regular YouTube app</h3>
-          <ul class="list-icons">
-            <li><span class="icon-circle ic-gray" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg></span><div><strong>Recommendations everywhere</strong><span class="d">Suggested videos from channels you've never heard of, one tap away.</span></div></li>
-            <li><span class="icon-circle ic-gray" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="m10 8.5 5 3.5-5 3.5z"/></svg></span><div><strong>Autoplay rabbit holes</strong><span class="d">One video rolls into the next, and the next, and the next.</span></div></li>
-            <li><span class="icon-circle ic-gray" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10 8h4M10 12h4"/></svg></span><div><strong>Endless Shorts</strong><span class="d">Quick, swipeable clips that are hard for anyone to put down.</span></div></li>
-          </ul>
-        </div>
-        <div class="panel after">
-          <h3><img src="/images/icon-192.png" alt="" width="48" height="48" style="border-radius:12px">CozyScreen</h3>
-          <ul class="list-icons">
-            <li><span class="icon-circle ic-blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6z"/><path d="m9 12 2 2 4-4"/></svg></span><div><strong>Only channels you approve</strong><span class="d">No recommendations and no YouTube-wide search. Just the channels you picked.</span></div></li>
-            <li><span class="icon-circle ic-green" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><div><strong>Videos end, then it's home</strong><span class="d">When a video finishes, CozyScreen closes it. Nothing plays next on its own.</span></div></li>
-            <li><span class="icon-circle ic-yellow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="currentColor"/><circle cx="15" cy="12" r="2" fill="currentColor"/><circle cx="7" cy="18" r="2" fill="currentColor"/></svg></span><div><strong>Shorts hidden, limits set by you</strong><span class="d">Turn off Shorts, cap video length, or show only videos marked Made for Kids.</span></div></li>
-          </ul>
-        </div>
-      </div>
+      <ul class="why-grid">
+        <li class="why-item">
+          <span class="icon-circle ic-blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <p><strong>You pick the channels. That's it.</strong> Approve a channel once, and your child gets its whole library, with nothing extra mixed in.</p>
+        </li>
+        <li class="why-item">
+          <span class="icon-circle ic-lilac" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/><path d="M3 3l18 18"/></svg></span>
+          <p><strong>No accounts, no tracking.</strong> No sign-in and no profiles in the cloud. Everything stays on your device.</p>
+        </li>
+        <li class="why-item">
+          <span class="icon-circle ic-green" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="m8.5 12.2 2.4 2.4 4.6-5"/></svg></span>
+          <p><strong>Lookalikes stay out.</strong> Our starter packs only include official channels, checked every time.</p>
+        </li>
+        <li class="why-item">
+          <span class="icon-circle ic-peach" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V10m0-1.5a1.5 1.5 0 0 1 3 0V11m0-1a1.5 1.5 0 0 1 3 0v4.5a6.5 6.5 0 0 1-6.5 6.5h-.5a6 6 0 0 1-4.6-2.2L4.2 15a1.6 1.6 0 0 1 2.4-2.1L9 15"/></svg></span>
+          <p><strong>Calm by design.</strong> Big buttons, a simple home screen, and no trending feeds or flashy recommendations.</p>
+        </li>
+        <li class="why-item">
+          <span class="icon-circle ic-yellow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></span>
+          <p><strong>You stay in charge of time.</strong> Daily limits, bedtime and Face ID for grown-ups.</p>
+        </li>
+      </ul>
     </div>
   </section>
 
-  <!-- 3. How it works -->
+  <!-- 3. How it works: screenshot carousel (vanilla JS in /js/site.js)
+       To swap a screenshot, change the <img> src/srcset/alt in its slide. Portrait shots
+       (1032 × 1376) use <figure class="ipad portrait">; for a landscape shot (1376 × 1032) use
+       <figure class="ipad landscape"> and its width/height. Add or remove a whole
+       <div class="carousel-slide"> to change the number of slides: the dots, counters and
+       "N of M" labels are generated by the script. -->
   <section id="how" aria-labelledby="how-title">
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">How it works</span>
         <h2 id="how-title">Set up in a few minutes. Calm for years.</h2>
       </div>
-      <ol class="steps">
-        <li class="step">
-          <figure class="ipad portrait ipad-small">
-            <img src="/images/screens/add-channels-portrait.webp"
-                 srcset="/images/screens/add-channels-portrait-sm.webp 516w, /images/screens/add-channels-portrait.webp 1032w"
-                 sizes="(min-width: 900px) 300px, 80vw" width="1032" height="1376" loading="lazy" decoding="async"
-                 alt="Adding channels in Parent Settings: a search for “trains” finds the channel Happy Trains, above the channels already approved.">
-          </figure>
-          <span class="step-num" aria-hidden="true">1</span>
-          <h3>You pick the channels</h3>
-          <p>Search by name or paste a channel link, then approve the ones you love. Each child can have their own list.</p>
-        </li>
-        <li class="step">
-          <figure class="ipad portrait ipad-small">
-            <img src="/images/screens/who-is-watching-portrait.webp"
-                 srcset="/images/screens/who-is-watching-portrait-sm.webp 516w, /images/screens/who-is-watching-portrait.webp 1032w"
-                 sizes="(min-width: 900px) 300px, 80vw" width="1032" height="1376" loading="lazy" decoding="async"
-                 alt="“Who's watching?” with two big animal faces: Kid A the bear and Kid B the bunny.">
-          </figure>
-          <span class="step-num" aria-hidden="true">2</span>
-          <h3>Kids tap their face</h3>
-          <p>No reading, no passwords. Your child taps their animal and lands on their own videos.</p>
-        </li>
-        <li class="step">
-          <figure class="ipad portrait ipad-small">
-            <img src="/images/screens/channel-library-portrait.webp"
-                 srcset="/images/screens/channel-library-portrait-sm.webp 516w, /images/screens/channel-library-portrait.webp 1032w"
-                 sizes="(min-width: 900px) 300px, 80vw" width="1032" height="1376" loading="lazy" decoding="async"
-                 alt="One approved channel's videos: a grid of pastel video cards from Animal Friends, with a back button to Channels.">
-          </figure>
-          <span class="step-num" aria-hidden="true">3</span>
-          <h3>Watch worry-free</h3>
-          <p>Only approved videos, with nothing playing next on its own. You can leave the room for a minute.</p>
-        </li>
-      </ol>
+
+      <div class="carousel" role="region" aria-roledescription="carousel" aria-label="Screenshots: how CozyScreen works" data-carousel>
+        <div class="carousel-track" role="group" tabindex="0" aria-label="Steps. Use the left and right arrow keys to move between them.">
+          <div class="carousel-slide">
+            <figure class="ipad portrait">
+              <img src="/images/screens/add-channels-portrait.webp"
+                   srcset="/images/screens/add-channels-portrait-sm.webp 516w, /images/screens/add-channels-portrait.webp 1032w"
+                   sizes="(min-width: 900px) 420px, 82vw" width="1032" height="1376" loading="lazy" decoding="async"
+                   alt="Adding channels in Parent Settings: a search for “trains” finds the channel Happy Trains, above the channels already approved.">
+            </figure>
+            <div class="carousel-caption">
+              <span class="step-num" aria-hidden="true">1</span>
+              <h3>You pick the channels</h3>
+              <p>Search by name or paste a channel link, then approve the ones you love. Each child can have their own list.</p>
+            </div>
+          </div>
+          <div class="carousel-slide">
+            <figure class="ipad portrait">
+              <img src="/images/screens/who-is-watching-portrait.webp"
+                   srcset="/images/screens/who-is-watching-portrait-sm.webp 516w, /images/screens/who-is-watching-portrait.webp 1032w"
+                   sizes="(min-width: 900px) 420px, 82vw" width="1032" height="1376" loading="lazy" decoding="async"
+                   alt="“Who's watching?” with two big animal faces: Kid A the bear and Kid B the bunny.">
+            </figure>
+            <div class="carousel-caption">
+              <span class="step-num" aria-hidden="true">2</span>
+              <h3>Kids tap their face</h3>
+              <p>No reading, no passwords. Your child taps their animal and lands on their own videos.</p>
+            </div>
+          </div>
+          <div class="carousel-slide">
+            <figure class="ipad portrait">
+              <img src="/images/screens/channel-library-portrait.webp"
+                   srcset="/images/screens/channel-library-portrait-sm.webp 516w, /images/screens/channel-library-portrait.webp 1032w"
+                   sizes="(min-width: 900px) 420px, 82vw" width="1032" height="1376" loading="lazy" decoding="async"
+                   alt="One approved channel's videos: a grid of pastel video cards from Animal Friends, with a back button to Channels.">
+            </figure>
+            <div class="carousel-caption">
+              <span class="step-num" aria-hidden="true">3</span>
+              <h3>Watch worry-free</h3>
+              <p>Only approved videos, with nothing playing next on its own. When a video ends, your child is back on their own screen.</p>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-controls" hidden>
+          <button type="button" class="carousel-btn" data-prev aria-label="Previous step"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m14.5 6-6 6 6 6"/></svg></button>
+          <div class="carousel-dots" role="group" aria-label="Choose a step"></div>
+          <button type="button" class="carousel-btn" data-next aria-label="Next step"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9.5 6 6 6-6 6"/></svg></button>
+        </div>
+        <p class="visually-hidden" aria-live="polite" data-status></p>
+      </div>
     </div>
   </section>
 
-  <!-- 4. Features -->
-  <section id="features" class="band" aria-labelledby="features-title">
+  <!-- 4. Features: tabs (vanilla JS in /js/site.js). Without JS, all three panels show in turn. -->
+  <section id="features" class="band features-section" aria-labelledby="features-title">
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Features</span>
@@ -201,261 +225,121 @@
         <p>Made for little hands, with grown-up controls tucked safely behind your PIN.</p>
       </div>
 
-      <div class="features">
+      <div class="ftabs" data-tabs>
+        <div class="ftab-list" role="tablist" aria-label="Features" hidden>
+          <button type="button" role="tab" id="ftab-kids" aria-controls="fpanel-kids" aria-selected="true">For kids</button>
+          <button type="button" role="tab" id="ftab-parents" aria-controls="fpanel-parents" aria-selected="false" tabindex="-1">For parents</button>
+          <button type="button" role="tab" id="ftab-privacy" aria-controls="fpanel-privacy" aria-selected="false" tabindex="-1">Privacy</button>
+        </div>
 
-        <article class="feature">
-          <div class="feature-art">
-            <figure class="ipad landscape">
-              <img src="/images/screens/channels-landscape.webp"
-                   srcset="/images/screens/channels-landscape-sm.webp 688w, /images/screens/channels-landscape.webp 1376w"
-                   sizes="(min-width: 900px) 540px, 92vw" width="1376" height="1032" loading="lazy" decoding="async"
-                   alt="The Channels tab: big pastel tiles, one for each of eight approved channels.">
-            </figure>
-          </div>
-          <div class="feature-text">
-            <span class="icon-circle ic-blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
-            <h3>Approved channels only</h3>
-            <p>You choose the channels, and that's all your child sees. Find them by name or @handle, or paste a channel link, then tap Approve.</p>
-            <ul class="checks">
-              <li>No browsing all of YouTube</li>
-              <li>Each child gets their own channel list</li>
-              <li>Add or remove channels anytime, behind your PIN</li>
-            </ul>
-          </div>
-        </article>
+        <div class="fpanel" id="fpanel-kids" role="tabpanel" aria-labelledby="ftab-kids" tabindex="0">
+          <h3 class="fpanel-title">For kids</h3>
+          <figure class="ipad portrait fpanel-art">
+            <img src="/images/screens/home-portrait.webp"
+                 srcset="/images/screens/home-portrait-sm.webp 516w, /images/screens/home-portrait.webp 1032w"
+                 sizes="(min-width: 900px) 260px, 60vw" width="1032" height="1376" loading="lazy" decoding="async"
+                 alt="The Home screen in portrait: videos from approved channels, with the kid's avatar, shuffle and refresh buttons.">
+          </figure>
+          <ul class="fgrid">
+            <li class="fcard">
+              <h4><span class="icon-circle ic-green" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V10m0-1.5a1.5 1.5 0 0 1 3 0V11m0-1a1.5 1.5 0 0 1 3 0v4.5a6.5 6.5 0 0 1-6.5 6.5h-.5a6 6 0 0 1-4.6-2.2L4.2 15a1.6 1.6 0 0 1 2.4-2.1L9 15"/></svg></span>Big buttons for little hands</h4>
+              <p>Picture buttons sized for small fingers, so no reading is needed. Portrait or landscape, with VoiceOver labels and gentle animations that respect Reduce Motion.</p>
+            </li>
+            <li class="fcard">
+              <h4><span class="icon-circle ic-blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span>No recommendations, no autoplay</h4>
+              <p>Home shows only the newest videos from your approved channels. When a video ends, your child is back home. Shuffle finds more from the same channels.</p>
+            </li>
+            <li class="fcard">
+              <h4><span class="icon-circle ic-yellow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6.5" width="18" height="13" rx="3"/><path d="M7 3.5h10"/><path d="m10.5 10.5 4 2.5-4 2.5z"/></svg></span>Every video from each channel</h4>
+              <p>Each approved channel's whole library, not just the latest uploads. That old favorite from two years ago is still there, and new uploads appear on their own.</p>
+            </li>
+            <li class="fcard">
+              <h4><span class="icon-circle ic-lilac" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.5-4.5"/></svg></span>Search that finds videos instantly</h4>
+              <p>Searches only your approved channels by title, #tag or name, even offline, with topic tiles you can change. Free: recent videos. Plus: every video.</p>
+            </li>
+            <li class="fcard">
+              <h4><span class="icon-circle ic-peach" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M9 21h6"/></svg></span>Tap and talk</h4>
+              <p>Kids who can't type yet tap the panda mic and say “fire trucks.” You turn it on in setup, so permission pop-ups never appear in front of your child.</p>
+            </li>
+            <li class="fcard">
+              <h4><span class="icon-circle ic-pink" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.3-8.8-8.5C1.9 8.4 4 5 7.3 5c2 0 3.4 1 4.7 2.7C13.3 6 14.7 5 16.7 5 20 5 22.1 8.4 20.8 11.5 19 15.7 12 20 12 20z"/></svg></span>Favorites, one press away</h4>
+              <p>Press and hold any video to save it. Each child has their own Favorites, ready for the fiftieth time through the fire truck song.</p>
+            </li>
+          </ul>
+        </div>
 
-        <article class="feature">
-          <div class="feature-art">
-            <figure class="ipad portrait">
-              <img src="/images/screens/home-portrait.webp"
-                   srcset="/images/screens/home-portrait-sm.webp 516w, /images/screens/home-portrait.webp 1032w"
-                   sizes="(min-width: 900px) 380px, 80vw" width="1032" height="1376" loading="lazy" decoding="async"
-                   alt="The Home screen in portrait: videos from approved channels, with the kid's avatar, shuffle and refresh buttons.">
-            </figure>
-          </div>
-          <div class="feature-text">
-            <span class="icon-circle ic-green" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span>
-            <h3>No recommendations, no autoplay rabbit holes</h3>
-            <p>Home shows the newest videos from your approved channels, and nothing else. When a video ends, CozyScreen closes it and your child is back on their own screen.</p>
-            <ul class="checks">
-              <li>No suggested videos from other channels</li>
-              <li>Nothing plays next on its own</li>
-              <li>A Shuffle button for something new from the same channels</li>
-            </ul>
-          </div>
-        </article>
+        <div class="fpanel" id="fpanel-parents" role="tabpanel" aria-labelledby="ftab-parents" tabindex="0">
+          <h3 class="fpanel-title">For parents</h3>
+          <figure class="ipad portrait fpanel-art">
+            <img src="/images/screens/filters-portrait.webp"
+                 srcset="/images/screens/filters-portrait-sm.webp 516w, /images/screens/filters-portrait.webp 1032w"
+                 sizes="(min-width: 900px) 260px, 60vw" width="1032" height="1376" loading="lazy" decoding="async"
+                 alt="Parent Settings filters for Kid A: Hide Shorts on, max video length off, and “Only show videos marked Made for Kids” off.">
+          </figure>
+          <ul class="fgrid">
+            <li class="fcard">
+              <h4><span class="icon-circle ic-blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6z"/><path d="m9 12 2 2 4-4"/></svg></span>Approved channels only</h4>
+              <p>Find a channel by name, @handle or link, then tap Approve. That's all your child sees. Each child gets their own list, and you can change it anytime.</p>
+            </li>
+            <li class="fcard">
+              <h4><span class="icon-circle ic-green" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.8"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.8"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.8"/><path d="M17 14v6M14 17h6"/></svg></span>Starter packs</h4>
+              <p>Packs like Learning, Music &amp; Songs, Animals &amp; Nature and Stories. Nothing is added until you choose, and every channel is checked each time you open one.</p>
+            </li>
+            <li class="fcard">
+              <h4><span class="icon-circle ic-pink" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13.5" r="7.5"/><circle cx="6.2" cy="6" r="2.6"/><circle cx="17.8" cy="6" r="2.6"/><path d="M9.3 16c1.6 1.4 3.8 1.4 5.4 0"/><path d="M9.5 12h.01M14.5 12h.01"/></svg></span>A profile for each child</h4>
+              <p>Each child picks an animal and keeps their own channels, favorites, blocked videos and length limit. Switching can ask for your PIN. One free; up to six with Plus.</p>
+            </li>
+            <li class="fcard">
+              <h4><span class="icon-circle ic-yellow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="currentColor"/><circle cx="15" cy="12" r="2" fill="currentColor"/><circle cx="7" cy="18" r="2" fill="currentColor"/></svg></span>Filters that fit your family</h4>
+              <p>Hide Shorts (on from the start), Made for Kids only and, with Plus, a max video length of 10 to 60 minutes. Block any video with a long press.</p>
+            </li>
+            <li class="fcard">
+              <h4><span class="icon-circle ic-blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></span>Daily time limits and bedtime <span class="badge">Plus</span></h4>
+              <p>Set both for each child; only time playing videos counts. When time is up, a sleepy panda says it's time for a break. Only you can add more time.</p>
+            </li>
+            <li class="fcard">
+              <h4><span class="icon-circle ic-lilac" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>Watch history <span class="badge">Plus</span></h4>
+              <p>What each child watched in the last 30 days, grouped by day. Only video IDs and times are kept, and they delete themselves. Clear it anytime.</p>
+            </li>
+          </ul>
+        </div>
 
-        <article class="feature">
-          <div class="feature-art">
-            <figure class="ipad landscape">
-              <img src="/images/screens/profiles-landscape.webp"
-                   srcset="/images/screens/profiles-landscape-sm.webp 688w, /images/screens/profiles-landscape.webp 1376w"
-                   sizes="(min-width: 900px) 540px, 92vw" width="1376" height="1032" loading="lazy" decoding="async"
-                   alt="The Profiles screen: Kid A and Kid B with their animal avatars; Kid A's details list approved channels, favorites, blocked videos and max video length.">
-            </figure>
-          </div>
-          <div class="feature-text">
-            <span class="icon-circle ic-pink" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13.5" r="7.5"/><circle cx="6.2" cy="6" r="2.6"/><circle cx="17.8" cy="6" r="2.6"/><path d="M9.3 16c1.6 1.4 3.8 1.4 5.4 0"/><path d="M9.5 12h.01M14.5 12h.01"/></svg></span>
-            <h3>A profile for each child, up to six</h3>
-            <p class="small muted">One profile on the free plan; up to six with CozyScreen Plus.</p>
-            <p>Every child picks a fun animal: a bear, bunny, cat, frog, owl or panda. Each profile keeps its own channels, favorites, blocked videos and video length limit.</p>
-            <ul class="checks">
-              <li>Kids switch by tapping their own face</li>
-              <li>Ask for the PIN to switch, if you prefer</li>
-              <li>Nicknames stay on your iPad, never shared</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="feature">
-          <div class="feature-art">
-            <figure class="ipad landscape">
-              <img src="/images/screens/channel-library-landscape.webp"
-                   srcset="/images/screens/channel-library-landscape-sm.webp 688w, /images/screens/channel-library-landscape.webp 1376w"
-                   sizes="(min-width: 900px) 540px, 92vw" width="1376" height="1032" loading="lazy" decoding="async"
-                   alt="One channel's library in landscape: video cards from Animal Friends, with a back button to Channels.">
-            </figure>
-          </div>
-          <div class="feature-text">
-            <span class="icon-circle ic-yellow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6.5" width="18" height="13" rx="3"/><path d="M7 3.5h10"/><path d="m10.5 10.5 4 2.5-4 2.5z"/></svg></span>
-            <h3>Every video from each channel</h3>
-            <p>CozyScreen loads each approved channel's whole library, not just the latest uploads. That old favorite from two years ago? Still right there.</p>
-            <ul class="checks">
-              <li>Tap a channel to scroll through all of it</li>
-              <li>New uploads appear on their own</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="feature">
-          <div class="feature-art">
-            <figure class="ipad landscape">
-              <img src="/images/screens/search-landscape.webp"
-                   srcset="/images/screens/search-landscape-sm.webp 688w, /images/screens/search-landscape.webp 1376w"
-                   sizes="(min-width: 900px) 540px, 92vw" width="1376" height="1032" loading="lazy" decoding="async"
-                   alt="Search results for “trucks”: 12 videos, with a note that says “Only searches videos from your approved channels”.">
-            </figure>
-          </div>
-          <div class="feature-text">
-            <span class="icon-circle ic-lilac" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.5-4.5"/></svg></span>
-            <h3>Search that finds any video instantly</h3>
-            <p>Search looks only through your approved channels, by title, #tag or channel name. It runs on the iPad, so results appear as you type, even when you're offline.</p>
-            <ul class="checks">
-              <li>Never searches the rest of YouTube</li>
-              <li>Understands plurals: “trucks” finds “truck”</li>
-              <li>Topic tiles like Trucks, Songs and Dinosaurs, which you can change</li>
-              <li>Free plan: each channel's newest 100 videos. CozyScreen Plus: every video</li>
-            </ul>
-            <p class="small muted">Searching works offline. Playing a video needs an internet connection.</p>
-          </div>
-        </article>
-
-        <article class="feature">
-          <div class="feature-art">
-            <figure class="ipad portrait">
-              <img src="/images/screens/voice-search-portrait.webp"
-                   srcset="/images/screens/voice-search-portrait-sm.webp 516w, /images/screens/voice-search-portrait.webp 1032w"
-                   sizes="(min-width: 900px) 380px, 80vw" width="1032" height="1376" loading="lazy" decoding="async"
-                   alt="The Search tab: a big mint microphone with panda ears (here asking a grown-up to turn on Tap and talk) next to colorful topic tiles like Trucks, Animals and Songs.">
-            </figure>
-          </div>
-          <div class="feature-text">
-            <span class="icon-circle ic-peach" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M9 21h6"/></svg></span>
-            <h3>Tap and talk, right on the iPad</h3>
-            <p>Kids who can't type yet tap the big panda microphone and say “fire trucks.” Speech is turned into words on the iPad itself and never sent anywhere.</p>
-            <ul class="checks">
-              <li>You turn it on during setup, so permission pop-ups never appear in front of your child</li>
-              <li>Searches only your approved channels, just like typing</li>
-            </ul>
-            <p class="small muted">Needs an iPad that supports on-device speech recognition.</p>
-          </div>
-        </article>
-
-        <article class="feature">
-          <div class="feature-art">
-            <figure class="ipad portrait">
-              <img src="/images/screens/filters-portrait.webp"
-                   srcset="/images/screens/filters-portrait-sm.webp 516w, /images/screens/filters-portrait.webp 1032w"
-                   sizes="(min-width: 900px) 380px, 80vw" width="1032" height="1376" loading="lazy" decoding="async"
-                   alt="Parent Settings filters for Kid A: Hide Shorts on, max video length off, and “Only show videos marked Made for Kids” off.">
-            </figure>
-          </div>
-          <div class="feature-text">
-            <span class="icon-circle ic-yellow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="currentColor"/><circle cx="15" cy="12" r="2" fill="currentColor"/><circle cx="7" cy="18" r="2" fill="currentColor"/></svg></span>
-            <h3>Filters that fit your family</h3>
-            <p>Fine-tune what shows up, child by child. Filters apply everywhere: Home, channels, search and favorites.</p>
-            <ul class="checks">
-              <li><strong>Hide Shorts</strong>, on from the start</li>
-              <li><strong>Max video length</strong>: 10, 20, 30 or 60 minutes (CozyScreen Plus)</li>
-              <li><strong>Made for Kids only</strong>: show only videos YouTube marks as made for kids</li>
-              <li><strong>Block any video</strong> with a long press. It disappears everywhere, and only you can bring it back</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="feature">
-          <div class="feature-art">
-            <figure class="ipad portrait">
-              <img src="/images/screens/favorites-portrait.webp"
-                   srcset="/images/screens/favorites-portrait-sm.webp 516w, /images/screens/favorites-portrait.webp 1032w"
-                   sizes="(min-width: 900px) 380px, 80vw" width="1032" height="1376" loading="lazy" decoding="async"
-                   alt="The Favorites tab: three saved videos, each with a little heart badge.">
-            </figure>
-          </div>
-          <div class="feature-text">
-            <span class="icon-circle ic-pink" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.3-8.8-8.5C1.9 8.4 4 5 7.3 5c2 0 3.4 1 4.7 2.7C13.3 6 14.7 5 16.7 5 20 5 22.1 8.4 20.8 11.5 19 15.7 12 20 12 20z"/></svg></span>
-            <h3>Favorites, one press away</h3>
-            <p>Press and hold any video to save it. Each child has their own Favorites, ready for the fiftieth time through the fire truck song.</p>
-          </div>
-        </article>
-
-        <article class="feature">
-          <div class="feature-art">
-            <figure class="ipad landscape">
-              <img src="/images/screens/pin-landscape.webp"
-                   srcset="/images/screens/pin-landscape-sm.webp 688w, /images/screens/pin-landscape.webp 1376w"
-                   sizes="(min-width: 900px) 540px, 92vw" width="1376" height="1032" loading="lazy" decoding="async"
-                   alt="“Enter your PIN” for Parent settings, with four dots and a big round number pad.">
-            </figure>
-          </div>
-          <div class="feature-text">
-            <span class="icon-circle ic-lilac" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>
-            <h3>Parent Settings, locked with your PIN</h3>
-            <p>Everything grown-up sits behind a 4-digit PIN: channels, filters, profiles, and any link that leaves the app, including links inside the video player.</p>
-            <ul class="checks">
-              <li>Your PIN never leaves the iPad and is never stored as plain text</li>
-              <li>Kids can still hide a video they don't like; only you can unhide it</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="feature">
-          <div class="feature-art">
-            <div class="duo">
-              <figure class="ipad landscape">
-                <img src="/images/screens/who-is-watching-landscape.webp"
-                     srcset="/images/screens/who-is-watching-landscape-sm.webp 688w, /images/screens/who-is-watching-landscape.webp 1376w"
-                     sizes="(min-width: 900px) 460px, 76vw" width="1376" height="1032" loading="lazy" decoding="async"
-                     alt="“Who's watching?” in landscape, with Kid A and Kid B side by side.">
-              </figure>
-              <figure class="ipad portrait">
-                <img src="/images/screens/search-portrait.webp"
-                     srcset="/images/screens/search-portrait-sm.webp 516w, /images/screens/search-portrait.webp 1032w"
-                     sizes="(min-width: 900px) 200px, 32vw" width="1032" height="1376" loading="lazy" decoding="async"
-                     alt="Search in portrait, with big videos sized for small fingers.">
-              </figure>
-            </div>
-          </div>
-          <div class="feature-text">
-            <span class="icon-circle ic-green" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V10m0-1.5a1.5 1.5 0 0 1 3 0V11m0-1a1.5 1.5 0 0 1 3 0v4.5a6.5 6.5 0 0 1-6.5 6.5h-.5a6 6 0 0 1-4.6-2.2L4.2 15a1.6 1.6 0 0 1 2.4-2.1L9 15"/></svg></span>
-            <h3>Big buttons for little hands</h3>
-            <p>Large, friendly buttons with pictures instead of words, sized for small fingers. Hold the iPad any way you like: CozyScreen looks great in portrait and landscape.</p>
-            <ul class="checks">
-              <li>No reading needed to get around</li>
-              <li>Gentle animations that switch off with Reduce Motion</li>
-              <li>VoiceOver labels on every button</li>
-            </ul>
-          </div>
-        </article>
-
+        <div class="fpanel" id="fpanel-privacy" role="tabpanel" aria-labelledby="ftab-privacy" tabindex="0">
+          <h3 class="fpanel-title">Privacy</h3>
+          <figure class="ipad portrait fpanel-art">
+            <img src="/images/screens/pin-portrait.webp"
+                 srcset="/images/screens/pin-portrait-sm.webp 516w, /images/screens/pin-portrait.webp 1032w"
+                 sizes="(min-width: 900px) 260px, 60vw" width="1032" height="1376" loading="lazy" decoding="async"
+                 alt="“Enter your PIN” for Parent settings, with four dots and a big round number pad.">
+          </figure>
+          <ul class="fgrid">
+            <li class="fcard">
+              <h4><span class="icon-circle ic-lilac" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>Locked with your PIN</h4>
+              <p>Channels, filters, profiles and purchases sit behind a 4-digit PIN. It never leaves the device and is never stored as plain text.</p>
+            </li>
+            <li class="fcard">
+              <h4><span class="icon-circle ic-blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M9 9.5v1M15 9.5v1M12 9.5V13h-1M9.5 16c1.5 1 3.5 1 5 0"/></svg></span>Face ID and Touch ID</h4>
+              <p>Open Parent Settings with a glance. It's off until you turn it on, and your PIN always works. CozyScreen never sees biometric data.</p>
+            </li>
+            <li class="fcard">
+              <h4><span class="icon-circle ic-peach" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></span>No surprise exits</h4>
+              <p>Any link that leaves the app, including links inside the video player, asks for your PIN first.</p>
+            </li>
+            <li class="fcard">
+              <h4><span class="icon-circle ic-pink" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M10.6 5.1A10 10 0 0 1 12 5c5 0 8.5 4.5 9.5 7a13 13 0 0 1-2.7 3.9M6.6 6.6C4.4 8 3 10.2 2.5 12c1 2.5 4.5 7 9.5 7a9.7 9.7 0 0 0 5.4-1.6"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg></span>Hidden stays hidden</h4>
+              <p>Kids can hide a video they don't like, and it disappears everywhere. Only you can bring it back.</p>
+            </li>
+            <li class="fcard">
+              <h4><span class="icon-circle ic-yellow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M9 21h6"/></svg></span>Voice stays on the device</h4>
+              <p>Tap and talk turns speech into words on the device itself. Audio is never sent anywhere or saved.</p>
+            </li>
+            <li class="fcard">
+              <h4><span class="icon-circle ic-green" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2.5" width="16" height="19" rx="3"/><path d="M11 18.5h2"/></svg></span>Nicknames stay home</h4>
+              <p>Kid nicknames and avatars stay on your device, never shared. No account, no tracking. <a href="#privacy">Our privacy promise</a></p>
+            </li>
+          </ul>
+        </div>
       </div>
-    </div>
-  </section>
-
-  <!-- 4b. Parent tools (Phase 1) -->
-  <section id="parent-tools" aria-labelledby="tools-title">
-    <div class="container">
-      <div class="section-head">
-        <span class="eyebrow">For grown-ups</span>
-        <h2 id="tools-title">Calm limits, set by you.</h2>
-        <p>Quick to unlock for you, out of reach for little hands. Everything here stays on your iPad.</p>
-      </div>
-      <ul class="tool-grid">
-        <li class="tool">
-          <span class="icon-circle ic-lilac" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M9 9.5v1M15 9.5v1M12 9.5V13h-1M9.5 16c1.5 1 3.5 1 5 0"/></svg></span>
-          <h3>Face ID and Touch ID</h3>
-          <p>Open Parent Settings with a glance instead of typing your PIN. It's off until you turn it on, the iPad's passcode never unlocks it, and your PIN always works.</p>
-          <p class="small muted">Face and fingerprint checks happen inside iPadOS. CozyScreen never sees biometric data.</p>
-        </li>
-        <li class="tool">
-          <span class="icon-circle ic-blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></span>
-          <h3>Time limits and bedtime <span class="badge">Plus</span></h3>
-          <p>Set a daily watching limit and a bedtime for each child. Only time spent actually playing videos counts. When time is up, the video pauses and a sleepy panda says it's time for a break.</p>
-          <p class="small muted">Only your PIN or Face ID can add 15 or 30 more minutes.</p>
-        </li>
-        <li class="tool">
-          <span class="icon-circle ic-yellow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>
-          <h3>Watch history <span class="badge">Plus</span></h3>
-          <p>See what each child watched in the last 30 days, grouped by day. Only video IDs and times are kept on the iPad; titles and pictures are looked up when you open it, never saved.</p>
-          <p class="small muted">Entries delete themselves after 30 days. Clear a child's history anytime.</p>
-        </li>
-        <li class="tool">
-          <span class="icon-circle ic-green" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.8"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.8"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.8"/><path d="M17 14v6M14 17h6"/></svg></span>
-          <h3>Starter packs</h3>
-          <p>Not sure where to begin? Pick a pack, such as Learning, Music &amp; Songs, Animals &amp; Nature or Stories, and choose the channels you like from it. Nothing is added until you say so.</p>
-          <p class="small muted">Every suggested channel is checked against YouTube each time you open a pack.</p>
-        </li>
-      </ul>
     </div>
   </section>
 
@@ -487,6 +371,22 @@
     </div>
   </section>
 
+  <!-- 6. Built by a parent -->
+  <section class="parent-note" aria-labelledby="note-title">
+    <div class="container">
+      <div class="note-card">
+        <h2 id="note-title">Built by a parent</h2>
+        <p>I made CozyScreen for my son. I wanted him watching videos from channels I'd picked myself, ones that help him learn new things, grow, find his voice and, most of all, have fun.</p>
+        <p>The video apps I tried kept suggesting things I didn't want him watching or copying. I'd block a channel, and a lookalike would pop up with similar videos. Keeping up felt impossible.</p>
+        <p>With CozyScreen, he watches videos from the channels I've looked into and chosen, and I can set a daily time limit and a bedtime, so I decide how much he watches each day. It's helped me feel more confident about his screen time, and I've loved watching him sing along, try new words and bring what he learns into his everyday life.</p>
+        <div class="signature">
+          <span class="icon-circle ic-pink" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.3-8.8-8.5C1.9 8.4 4 5 7.3 5c2 0 3.4 1 4.7 2.7C13.3 6 14.7 5 16.7 5 20 5 22.1 8.4 20.8 11.5 19 15.7 12 20 12 20z"/></svg></span>
+          <span>Samir, CozyScreen's developer</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- 7. Pricing -->
   <section class="band" id="pricing" aria-labelledby="pricing-title">
     <div class="container">
@@ -500,29 +400,35 @@
           <h3>CozyScreen</h3>
           <p class="price">Free</p>
           <ul class="checks">
-            <li>Unlimited watching of your approved channels</li>
-            <li>1 kid profile and up to 5 channels</li>
-            <li>Search each channel's newest videos</li>
-            <li>Hide Shorts and Made for Kids filters</li>
-            <li>Face ID, starter packs and the full privacy promise</li>
+            <li>1 kid profile</li>
+            <li>Up to 3 approved channels</li>
+            <li>Search each channel's recent videos</li>
+            <li>Basic filters: Hide Shorts and Made for Kids only</li>
           </ul>
+          <p class="small"><strong>Watching approved channels is always free.</strong></p>
         </div>
         <div class="price-card plus">
           <h3>CozyScreen Plus</h3>
           <ul class="plan-list" aria-label="CozyScreen Plus plans">
-            <li><span class="plan-name">Monthly</span><span class="plan-price">$2.99<small> / month</small></span></li>
-            <li><span class="plan-name">Yearly <span class="badge">7-day free trial</span></span><span class="plan-price">$19.99<small> / year</small></span></li>
-            <li><span class="plan-name">Lifetime</span><span class="plan-price">$39.99<small> once</small></span></li>
+            <li class="plan-featured">
+              <span class="plan-name">Yearly <span class="badge">Save 58%</span></span>
+              <span class="plan-price">$19.99<small> / year</small></span>
+              <span class="plan-note">Starts with a 7-day free trial</span>
+            </li>
+            <li>
+              <span class="plan-name">Monthly</span>
+              <span class="plan-price">$3.99<small> / month</small></span>
+            </li>
           </ul>
           <ul class="checks">
-            <li>Up to 6 kid profiles and unlimited channels</li>
-            <li>Search every video from your channels</li>
-            <li>Max video length filter</li>
+            <li>Up to 6 kid profiles</li>
+            <li>Unlimited channels</li>
+            <li>Search every video in each channel's library</li>
+            <li>All filters, including max video length</li>
+            <li>Watch history</li>
             <li>Daily time limits and bedtime</li>
-            <li>Watch history for each kid</li>
           </ul>
-          <p class="small"><strong>Watching approved channels is always free</strong>, with or without Plus.</p>
-          <p class="small muted">Prices in US dollars; the App Store shows your local price. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the period. The free trial is for new subscribers and becomes a paid yearly subscription unless cancelled. Manage or cancel anytime in your Apple Account settings. Purchases are handled by Apple.</p>
+          <p class="small muted">Subscriptions renew automatically. Cancel anytime in your Apple account settings.</p>
         </div>
       </div>
     </div>
@@ -537,7 +443,6 @@
         <p>Plans, not promises: no dates yet, but here's where CozyScreen is headed.</p>
       </div>
       <ul class="roadmap">
-        <li><span class="icon-circle ic-green" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span>CozyScreen for iPhone</li>
         <li><span class="icon-circle ic-blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19a4.5 4.5 0 0 0 .5-9 6 6 0 0 0-11.6 1.5A3.75 3.75 0 0 0 7 19z"/></svg></span>iCloud sync with your family's iCloud</li>
         <li><span class="icon-circle ic-pink" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="8" height="13" rx="2"/><rect x="13.5" y="3.5" width="8" height="16.5" rx="2"/><path d="M10.5 12h3"/></svg></span>Manage from a parent's iPhone</li>
       </ul>
@@ -558,11 +463,11 @@
         </details>
         <details>
           <summary>Is CozyScreen free?</summary>
-          <div class="answer"><p>Yes. CozyScreen is free to download, and watching your approved channels is always free. CozyScreen Plus adds extra parental controls (more profiles and channels, full-library search, max video length, time limits and bedtime, and watch history) for $2.99 a month, $19.99 a year with a 7-day free trial, or $39.99 once. Purchases are handled by Apple and sit behind your PIN.</p></div>
+          <div class="answer"><p>Yes. CozyScreen is free to download, and watching your approved channels is always free. CozyScreen Plus adds extra parental controls (more profiles and channels, full-library search, all filters including max video length, watch history, and daily time limits and bedtime) for $19.99 a year with a 7-day free trial, or $3.99 a month. Subscriptions renew automatically, and you can cancel anytime in your Apple account settings. Purchases are handled by Apple and sit behind your PIN.</p></div>
         </details>
         <details>
           <summary>Which devices does it work on?</summary>
-          <div class="answer"><p>iPad, with iPadOS 17 or later. An iPhone version is on our list of ideas.</p></div>
+          <div class="answer"><p>iPhone and iPad, with iOS or iPadOS 17 or later. It's one app for both, in portrait and landscape.</p></div>
         </details>
         <details>
           <summary>Do I need to create an account?</summary>
